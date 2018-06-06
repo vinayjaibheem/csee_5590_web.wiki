@@ -16,4 +16,4 @@
 
 ![](https://github.com/vinayjaibheem/csee_5590_web/blob/master/ICP1/Documentation/Screenshot%20(11).png)
 
-[Click here to view website](https://github.com/vinayjaibheem/csee_5590_web/blob/master/ICP1/Source/index.html)
+[Click here to view source](https://github.com/vinayjaibheem/csee_5590_web/blob/master/ICP1/Source/index.html)
