@@ -17,7 +17,6 @@
 
 ![](https://github.com/vinayjaibheem/csee_5590_web/blob/master/ICP1/Documentation/Screenshot%20(11).png)
 
-[Click here to view source](https://github.com/vinayjaibheem/csee_5590_web/blob/master/ICP1/Source/index.html)
 
 **Website**
 
@@ -28,3 +27,15 @@
 ![](https://github.com/vinayjaibheem/csee_5590_web/blob/master/ICP1/Documentation/Screenshot%20(14).png)
 
 ![](https://github.com/vinayjaibheem/csee_5590_web/blob/master/ICP1/Documentation/Screenshot%20(15).png)
+
+**CSS**
+
+![](https://github.com/vinayjaibheem/csee_5590_web/blob/master/ICP1/Documentation/Screenshot%20(16).png)
+
+**Source Code**
+
+![](https://github.com/vinayjaibheem/csee_5590_web/blob/master/ICP1/Documentation/Screenshot%20(17).png)
+
+![](https://github.com/vinayjaibheem/csee_5590_web/blob/master/ICP1/Documentation/Screenshot%20(18).png)
+
+![](https://github.com/vinayjaibheem/csee_5590_web/blob/master/ICP1/Documentation/Screenshot%20(19).png)
