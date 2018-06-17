@@ -1,4 +1,4 @@
-**# 1. Developed a basic to-do list application using Angular JS elements which are discussed and used in Use Case**
+# ** 1. Developed a basic to-do list application using Angular JS elements which are discussed and used in Use Case**
 
 ![](https://github.com/vinayjaibheem/csee_5590_web/blob/master/ICP4/ToDo%20List/Documentation/Screenshot%20(46).png)
 
