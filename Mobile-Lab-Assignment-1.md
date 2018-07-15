@@ -1,6 +1,6 @@
 # Created a mobile application with the following requirements. Application has a good UI/UX.
 
-**1.Used the features such as login, signup and social login that I built for the first lab **
+**1.Used the features such as login, signup and social login that I built for the first lab**
 
 ![](https://github.com/vinayjaibheem/csee_5590_web/blob/master/Mobile%20Lab1/Documentaion/Screenshot_1531537504.png)
 
